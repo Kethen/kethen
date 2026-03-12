@@ -8,6 +8,7 @@ I'm generally a C dev, though I've also contributed to various C++, C#, Android(
 
 These are some of my projects, if you like them and would like to help with my survival so that I can work on more of them, feel free to tip me on [ko-fi ☕](https://ko-fi.com/kethen)
 
+- https://github.com/kethen/aemu_postoffice
 - https://github.com/Kethen/RemasteredControls_GTpsp
 - https://github.com/Kethen/s4_league_fps_unlock
 - https://github.com/Kethen/pspemu_inet_multithread
